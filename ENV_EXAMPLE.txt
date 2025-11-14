@@ -1,0 +1,16 @@
+# Telegram Bot Configuration
+BOT_TOKEN=your_telegram_bot_token_here
+
+# Weather API Configuration
+WEATHER_API_KEY=your_openweathermap_api_key_here
+WEATHER_API_URL=https://api.openweathermap.org/data/2.5/weather
+
+# Database Configuration
+DATABASE_URL=sqlite:///db.sqlite3
+# For PostgreSQL use: postgresql://user:password@localhost:5432/weatherbot
+
+# Django Configuration
+SECRET_KEY=your-django-secret-key-here
+DEBUG=True
+ALLOWED_HOSTS=localhost,127.0.0.1
+
